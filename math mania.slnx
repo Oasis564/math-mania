@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="math mania/math mania.vcxproj" Id="610e7c2e-2ed3-43a7-bc6c-012d2aa745fb" />
+</Solution>
