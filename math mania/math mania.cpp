@@ -4,6 +4,26 @@
 using namespace std::numbers;
 using namespace std;
 
+void pow_function(int x, int y) {
+    int result = 0;
+    result = pow(x,y);
+    cout << x << " raised to the power of " << y << " = " << result << endl;
+
+    result = sqrt(x);
+    cout << x << " square root is " << result << endl;
+
+    result = cbrt(x);
+    cout << x << " cube root is " << result << endl;
+
+    result = hypot(x,y);
+    cout << x << " and " << y << " Make the hypotenuse = " << result << endl;
+}
+
+void int_function(int x, int y) {
+    int result = 0;
+
+}
+
 void mathematics() {
     float sidelength, volume;
     cout << "What is the side length of the cube?: ";
@@ -44,5 +64,6 @@ void mathematics() {
 // ask the user the sidelength of the cube and calculate the volume of the cube.
 int main()
 {
-    mathematics();
+    //mathematics();
+    pow_function(4, 4);
 }
