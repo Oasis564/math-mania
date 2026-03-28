@@ -128,6 +128,22 @@ void trig(float x) {
     cout << "The tan of " << x << " is: " << result << endl;
 
 }
+
+void isvalid() {
+    double side;
+    cout << "Enter the side length of the shape";
+    cin >> side;
+    // check if the input is valid
+    if (side >= 0) {
+        cout << " This is valid " << endl;
+    }
+}
+
+void angles(float degrees) {
+    // convert the angles from degrees to radius
+
+}
+
 // ask the user the sidelength of the cube and calculate the volume of the cube.
 int main()
 {
